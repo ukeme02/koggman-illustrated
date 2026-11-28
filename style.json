@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "name": "Koggman Illustrated",
+  "date": "2026-11-28",
+  "skeleton_status": "User explicitly selected the WhatIf skill's limb system",
+  "visual_status": "approved_locked",
+  "canonical_art": "runtime/Actor.tsx",
+  "canonical_skeleton": "runtime/what-if/rig.tsx",
+  "units": {
+    "angles": "degrees",
+    "clock": "integer frame",
+    "fps": 30,
+    "world": [
+      1920,
+      1080
+    ]
+  },
+  "bones": {
+    "upper_arm": 62,
+    "forearm": 58,
+    "thigh": 72,
+    "shin": 68,
+    "hand_forward": "+Y",
+    "palm": [
+      0,
+      10
+    ],
+    "control": "upstream FK joint angles"
+  },
+  "rest": {
+    "armL": {
+      "a": 8,
+      "b": -6
+    },
+    "armR": {
+      "a": 8,
+      "b": -6
+    },
+    "legL": {
+      "a": 0,
+      "b": 0
+    },
+    "legR": {
+      "a": 0,
+      "b": 0
+    }
+  },
+  "identity": {
+    "skin": "warm brown",
+    "hair": "black curls",
+    "chin": "three sparse marks",
+    "shirt": "light blue collared",
+    "trousers": "continuous blue denim",
+    "shoes": "black",
+    "mouth": "closed"
+  },
+  "palette": {
+    "ink": "#152C38",
+    "wall": "#28525F",
+    "side": "#193B48",
+    "skin": "#C58A50",
+    "shirt": "#8EBEE0",
+    "denim": "#32658B",
+    "amber": "#FFBA68",
+    "teal": "#55C6B4",
+    "cream": "#FFF0D1",
+    "red": "#F47D69"
+  },
+  "environment": {
+    "method": "source-built SVG",
+    "signature": "teal/navy structure, warm wood and amber practical light",
+    "depth": [
+      "foreground occluder when useful",
+      "perspective furniture and floor",
+      "back wall/window view"
+    ],
+    "lighting": "visible source with local pool and contact shadows",
+    "variety": "new location and time of day when the story needs it"
+  },
+  "motion": {
+    "anticipation_frames": [
+      3,
+      6
+    ],
+    "decisive_reach_frames": [
+      6,
+      12
+    ],
+    "settle_frames": [
+      4,
+      8
+    ],
+    "timings_are_examples_not_uniform_loops": true,
+    "stance": "fixed world ankles",
+    "hands": "forearm aligned",
+    "props": "palm parented"
+  },
+  "story": {
+    "narration": "address viewer's situation",
+    "answer": "early",
+    "labels": "short and object-specific",
+    "visual_roles": "cause, action, consequence",
+    "cta": "after value"
+  },
+  "formats": {
+    "short": [
+      1080,
+      1920,
+      30
+    ],
+    "longform": [
+      1920,
+      1080,
+      30
+    ]
+  },
+  "scope": "New Koggman production; preserve published masters; no automatic publication or channel asset replacement",
+  "approval": {
+    "date": "2026-11-28",
+    "user_direction": "finally you made an animation that is worth it ... so beautiful ... keep to it",
+    "scope": "Revised 25-second Windows Search proof: drawing, scene perspective, directional lighting, depth, silent acting, George and shot language"
+  },
+  "transitions": {
+    "required_for_next_longform": true,
+    "purpose": "Connect an action, object or new understanding across shots and locations",
+    "vocabulary": [
+      "motivated match cut",
+      "foreground wipe",
+      "short directional whip on scene change",
+      "audio bridge",
+      "clean action cut"
+    ],
+    "constraint": "Keep the focal object readable; do not cover the useful answer with an effect."
+  },
+  "shared_props_and_legacy_art": "runtime/Art.tsx",
+  "reference": "assets/furnished-wide.png"
+}

@@ -1,0 +1,8 @@
+node_modules/
+example/out/
+output/
+.env*
+*.mp3
+*.wav
+*.m4a
+*.log

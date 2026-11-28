@@ -1,0 +1,10 @@
+The fixed-bone skeleton and animation helpers in runtime/what-if/ are copied
+unchanged from kelano86/what-if-animation, commit
+8092fb5e825e55456d1d47fec0ebf595cb93cc0d.
+
+Copyright (c) 2026 FreshStack. MIT License.
+The complete required notice and licence are in runtime/what-if/LICENSE.
+
+Koggman's face, costume drawing, scene artwork, technical props, shot sequence
+and editorial guidance in this package are original project adaptations.
+No reference channel's character, video, soundtrack or voice is copied.

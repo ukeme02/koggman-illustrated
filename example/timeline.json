@@ -1,0 +1,146 @@
+{
+  "fps": 30,
+  "frames": 755,
+  "seconds": 25.166666666666668,
+  "timing": {
+    "close": 131,
+    "index": 260,
+    "return": 497,
+    "total": 755,
+    "shots": [
+      {
+        "start": 0,
+        "end": 71,
+        "camera": "medium",
+        "name": "The document is right here",
+        "soft": true,
+        "foreground": true
+      },
+      {
+        "start": 71,
+        "end": 131,
+        "camera": "screen",
+        "name": "The search fails",
+        "soft": true,
+        "foreground": false
+      },
+      {
+        "start": 131,
+        "end": 162,
+        "camera": "mouse",
+        "name": "The unhelpful second click",
+        "soft": false,
+        "foreground": false
+      },
+      {
+        "start": 162,
+        "end": 260,
+        "camera": "reaction",
+        "name": "That did not fix it",
+        "soft": true,
+        "foreground": true
+      },
+      {
+        "start": 260,
+        "end": 312,
+        "camera": "wide",
+        "name": "The whole coherent room",
+        "soft": false,
+        "foreground": false
+      },
+      {
+        "start": 312,
+        "end": 358,
+        "camera": "index",
+        "name": "A separate catalogue",
+        "soft": false,
+        "foreground": true
+      },
+      {
+        "start": 358,
+        "end": 408,
+        "camera": "card",
+        "name": "The librarian list",
+        "soft": true,
+        "foreground": false
+      },
+      {
+        "start": 408,
+        "end": 497,
+        "camera": "file",
+        "name": "Existing folder, missing entry",
+        "soft": true,
+        "foreground": true
+      },
+      {
+        "start": 497,
+        "end": 569,
+        "camera": "settings",
+        "name": "Check the included folders",
+        "soft": true,
+        "foreground": false
+      },
+      {
+        "start": 569,
+        "end": 652,
+        "camera": "card",
+        "name": "Add the folder to the catalogue",
+        "soft": true,
+        "foreground": false
+      },
+      {
+        "start": 652,
+        "end": 755,
+        "camera": "wide",
+        "name": "Return to the document",
+        "soft": false,
+        "foreground": false
+      }
+    ]
+  },
+  "events": [
+    {
+      "frame": 104,
+      "name": "stop",
+      "gain": 0.065,
+      "why": "Failed result lands in its pause"
+    },
+    {
+      "frame": 139,
+      "name": "click",
+      "gain": 0.16,
+      "why": "Macro mouse button contact"
+    },
+    {
+      "frame": 69,
+      "name": "zoom",
+      "gain": 0.05,
+      "why": "Cut from the held document to the search result"
+    },
+    {
+      "frame": 258,
+      "name": "whip",
+      "gain": 0.055,
+      "why": "Reveal the full furnished world"
+    },
+    {
+      "frame": 317,
+      "name": "paper",
+      "gain": 0.1,
+      "why": "Catalogue card is raised"
+    },
+    {
+      "frame": 597,
+      "name": "click",
+      "gain": 0.09,
+      "why": "Folder inclusion check"
+    },
+    {
+      "frame": 655,
+      "name": "complete",
+      "gain": 0.08,
+      "why": "Return to the now-visible successful result"
+    }
+  ],
+  "scope": "Original silent office demonstration. Not a recording of Windows or a performed test."
+}

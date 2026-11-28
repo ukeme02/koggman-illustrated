@@ -1,0 +1,11 @@
+// Same source drawing and two-stage rim shadow. Blur the alpha silhouette rather
+// than re-running SVG group filters across every path for each animated pose.
+const Module=require('node:module');
+const {raster}=require('./inspect.cjs');
+const {createCanvas,ImageData}=require('@napi-rs/canvas');
+function bitmap(s,width){const r=raster(s,width),p=r.pixels,c=createCanvas(r.width,r.height);c.getContext('2d').putImageData(new ImageData(new Uint8ClampedArray(p.buffer,p.byteOffset,p.byteLength),r.width,r.height),0,0);return c;}
+function box(src,w,h,r,horizontal){const dst=new Float32Array(src.length);if(!r){dst.set(src);return dst;}const outer=horizontal?h:w,inner=horizontal?w:h,step=horizontal?1:w,stride=horizontal?w:1,div=2*r+1;for(let k=0;k<outer;k++){const off=k*stride;let sum=0;for(let j=0;j<=Math.min(r,inner-1);j++)sum+=src[off+j*step];for(let i=0;i<inner;i++){dst[off+i*step]=sum/div;const add=i+r+1,sub=i-r;if(add<inner)sum+=src[off+add*step];if(sub>=0)sum-=src[off+sub*step];}}return dst;}
+function blur(a,w,h,sigma){const ideal=Math.sqrt(4*sigma*sigma+1);let lo=Math.floor(ideal);if(lo%2===0)lo--;const hi=lo+2,n=Math.round((12*sigma*sigma-3*lo*lo-12*lo-9)/(-4*lo-4));let v=a;for(let i=0;i<3;i++){const radius=((i<n?lo:hi)-1)/2;v=box(box(v,w,h,radius,true),w,h,radius,false);}return v;}
+function rim(c,factor){const x=c.getContext('2d'),im=x.getImageData(0,0,c.width,c.height),p=im.data,w=c.width,h=c.height,a=new Float32Array(w*h);for(let i=0;i<a.length;i++)a[i]=p[i*4+3]/255;const b=blur(a,w,h,1.8*factor),s1=new Float32Array(a.length),dx=Math.round(4*factor),dy=-Math.round(factor);for(let y=0;y<h;y++)for(let xx=0;xx<w;xx++){const i=y*w+xx,j=(y-dy)*w+xx-dx,v=(xx-dx>=0&&xx-dx<w&&y-dy>=0&&y-dy<h)?b[j]:0;s1[i]=a[i]+v*(1-a[i]);}const halo=blur(s1,w,h,14*factor),out=new Uint8ClampedArray(p.length);for(let y=0;y<h;y++)for(let xx=0;xx<w;xx++){const i=y*w+xx,j=(y-dy)*w+xx-dx,v=(xx-dx>=0&&xx-dx<w&&y-dy>=0&&y-dy<h)?b[j]:0,sa=v*(1-a[i]),ha=halo[i]*.35*(1-s1[i]),aa=a[i]+sa+ha;if(aa>1e-5){out[i*4]=p[i*4]+255*sa+255*ha;out[i*4+1]=p[i*4+1]+177*sa+154*ha;out[i*4+2]=p[i*4+2]+90*sa+74*ha;out[i*4+3]=aa*255;}}x.putImageData(new ImageData(out,w,h),0,0);return c;}
+function actorBitmap(s,factor=2){return rim(bitmap(s.replaceAll(' filter="url(#rimR)"',''),420*factor),factor);}
+module.exports={bitmap,actorBitmap,createCanvas,ImageData};

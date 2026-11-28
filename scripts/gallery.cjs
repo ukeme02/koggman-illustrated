@@ -1,0 +1,3 @@
+const fs=require('node:fs'),path=require('node:path');
+const {root,compile,svg,raster}=require('../example/inspect.cjs');
+(async()=>{const w=await compile(path.join(root,'example/World.tsx')),dir=path.join(root,'output/gallery');fs.mkdirSync(dir,{recursive:true});for(const set of ['office','hall','library','workshop','station','train']){const s=svg(w.SetFrame,{set});fs.writeFileSync(path.join(dir,set+'.svg'),s);fs.writeFileSync(path.join(dir,set+'.png'),raster(s,1280).asPng());console.log(set);}console.log('Editable original sets; actors and props are separate live layers.');})().catch(e=>{console.error(e);process.exitCode=1;});

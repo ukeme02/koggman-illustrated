@@ -1,0 +1,1 @@
+Read SKILL.md for the canonical animation workflow and README.md for runnable commands. AGENTS.md is the short project entry point. Do not create a competing character rig or copy credentials into this package.

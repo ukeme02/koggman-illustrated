@@ -1,0 +1,28 @@
+{
+  "name": "koggman-illustrated",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portable Koggman SVG animation skill and deterministic renderer",
+  "license": "MIT",
+  "scripts": {
+    "check": "node scripts/check.cjs",
+    "prepare": "node example/prepare-plates.cjs",
+    "stills": "node scripts/stills.cjs",
+    "demo": "node --expose-gc scripts/render.cjs",
+    "gallery": "node scripts/gallery.cjs"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "esbuild": "0.28.1",
+    "@resvg/resvg-js": "2.6.2",
+    "@napi-rs/canvas": "0.1.80"
+  },
+  "devDependencies": {
+    "typescript": "5.7.2",
+    "@types/react": "19.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

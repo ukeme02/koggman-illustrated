@@ -1,0 +1,1 @@
+For animation work, read SKILL.md and the linked visual contract first. Keep the canonical Actor drawing, unchanged upstream FK rig and +Y palm convention. Use the portable example commands in README.md; do not invent drive-specific imports. Read narration-and-sound.md for clear voice pacing. Creation does not authorize posting. Preserve user masters and private credentials.

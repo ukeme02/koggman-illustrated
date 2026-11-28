@@ -1,0 +1,44 @@
+{
+  "repository": "https://github.com/kelano86/what-if-animation",
+  "commit": "8092fb5e825e55456d1d47fec0ebf595cb93cc0d",
+  "copyright": "2026 FreshStack",
+  "license": "MIT",
+  "unchanged_files": [
+    {
+      "file": "runtime/what-if/rig.tsx",
+      "sha256": "d8cb97f48c938d5cb0d3ed2639164e7274ab370abab5b977ae7593f58ab68b57"
+    },
+    {
+      "file": "runtime/what-if/anim.ts",
+      "sha256": "a385529d6e38f83e56597d4b06d3ee6c944cf671b422020cda934e4dca69fe8b"
+    },
+    {
+      "file": "runtime/what-if/LICENSE",
+      "sha256": "296951d5c83eb4c9ca1179bbaa9a976bc9c46c5c319757bd45e59713eb35411d"
+    },
+    {
+      "file": "runtime/what-if/kit.tsx",
+      "sha256": "8f82194358603baacd2f59ba5c507ee5d1769c42164d0497ab9282d2da50f6d4"
+    },
+    {
+      "file": "runtime/what-if/light.tsx",
+      "sha256": "f8e7d7d76e56d959a0833bf4ab40770437ef00e566b934aaa6ee682e506340a6"
+    },
+    {
+      "file": "runtime/what-if/room.tsx",
+      "sha256": "3d03eb5edbe77b89ca460fae3d138ef0fd73048a6752764346e5a9a0204382b2"
+    },
+    {
+      "file": "runtime/what-if/furnish.tsx",
+      "sha256": "4a912a67a08bf189824c55a17aed42047c5238273957b062e3bf79dc2034d2d4"
+    }
+  ],
+  "original_koggman_files": [
+    "runtime/Art.tsx",
+    "runtime/Actor.tsx",
+    "example/Scene.tsx",
+    "example/World.tsx",
+    "example/compositor.cjs"
+  ],
+  "environment_kit_note": "28 November: actual unchanged upstream lighting/room helpers with MIT notices. User approved the revised Windows Search proof and its original Koggman three-quarter drawing; promoted unchanged to runtime/Actor.tsx."
+}

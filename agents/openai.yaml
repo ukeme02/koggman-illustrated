@@ -1,0 +1,6 @@
+interface:
+  display_name: "Koggman Illustrated"
+  short_description: "Koggman SVG scenes with the selected WhatIf skeleton"
+  default_prompt: "Use $koggman-illustrated to build a Koggman scene with the canonical skeleton, George and rich illustrated staging."
+policy:
+  allow_implicit_invocation: true
